@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/core/">
+    <Project Path="Hospital.Application/Hospital.Application.csproj" />
+    <Project Path="Hospital.Domain/Hospital.Domain.csproj" />
+    <Project Path="Hospital.Infraestructure/Hospital.Infraestructure.csproj" />
+    <Project Path="Hospital.Persistence/Hospital.Persistence.csproj" />
+  </Folder>
+  <Project Path="Hospital.API/Hospital.API.csproj" />
+</Solution>
